@@ -8,7 +8,7 @@
   "devDependencies": {
     "@nextapps-be/livewire-sortablejs": "^0.4.1",
     "@tailwindcss/vite": "^4.3.3",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "daisyui": "^5.7.50",
     "laravel-vite-plugin": "^3.2",
     "postcss": "^8.5.32",
